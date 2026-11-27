@@ -1,0 +1,26 @@
+# Local full stack: PostgreSQL + Go API + Angular (served by Caddy).
+# The API still serves demo data from memory; Postgres is ready with the schema for the full build.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: fgc_records
+      POSTGRES_USER: fgc
+      POSTGRES_PASSWORD: change-me-locally
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/migrations:/docker-entrypoint-initdb.d:ro
+    ports: ["5432:5432"]
+  api:
+    build: ./server
+    environment:
+      DEMO_AUTH: "true"   # seeded test accounts; turn off once Zitadel sign-in is added
+      ADDR: ":8080"
+      DATABASE_URL: postgres://fgc:change-me-locally@db:5432/fgc_records?sslmode=disable
+    depends_on: [db]
+  web:
+    build: ./web
+    ports: ["8080:80"]
+    depends_on: [api]
+volumes:
+  pgdata:

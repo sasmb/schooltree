@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.angular/
+.seed-export.mjs
+*.log
+.env
+.DS_Store
+/server/api
