@@ -1,4 +1,4 @@
-module github.com/sasmb/school-records/server
+module github.com/sasmb/schooltree/server
 
 go 1.24.7
 

@@ -10,8 +10,8 @@ import (
 
 	"github.com/go-chi/chi/v5"
 
-	"github.com/sasmb/school-records/server/internal/authz"
-	"github.com/sasmb/school-records/server/internal/domain"
+	"github.com/sasmb/schooltree/server/internal/authz"
+	"github.com/sasmb/schooltree/server/internal/domain"
 )
 
 func (s *Server) moreRoutes(r chi.Router) {

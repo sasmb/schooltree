@@ -14,9 +14,9 @@ import (
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
 
-	"github.com/sasmb/school-records/server/internal/authz"
-	"github.com/sasmb/school-records/server/internal/domain"
-	"github.com/sasmb/school-records/server/internal/store"
+	"github.com/sasmb/schooltree/server/internal/authz"
+	"github.com/sasmb/schooltree/server/internal/domain"
+	"github.com/sasmb/schooltree/server/internal/store"
 )
 
 type ctxKey struct{}

@@ -6,8 +6,8 @@ import (
 	"encoding/json"
 	"sync"
 
-	"github.com/sasmb/school-records/server/internal/domain"
-	"github.com/sasmb/school-records/server/internal/seed"
+	"github.com/sasmb/schooltree/server/internal/domain"
+	"github.com/sasmb/schooltree/server/internal/seed"
 )
 
 type Data struct {

@@ -12,8 +12,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/sasmb/school-records/server/internal/httpapi"
-	"github.com/sasmb/school-records/server/internal/store"
+	"github.com/sasmb/schooltree/server/internal/httpapi"
+	"github.com/sasmb/schooltree/server/internal/store"
 )
 
 func main() {

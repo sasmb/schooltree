@@ -5,7 +5,7 @@ package authz
 import (
 	"slices"
 
-	"github.com/sasmb/school-records/server/internal/domain"
+	"github.com/sasmb/schooltree/server/internal/domain"
 )
 
 type Role struct {

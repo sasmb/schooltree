@@ -3,7 +3,7 @@ package authz
 import (
 	"testing"
 
-	"github.com/sasmb/school-records/server/internal/domain"
+	"github.com/sasmb/schooltree/server/internal/domain"
 )
 
 func ptr(s string) *string { return &s }
